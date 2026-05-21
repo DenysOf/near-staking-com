@@ -1,0 +1,7 @@
+{
+  "public": {
+    "node_env" : "development",
+    "nearweek_widget_url": "https://nearweek.com/api/share/widgets/news-widget"
+  }
+}
+
